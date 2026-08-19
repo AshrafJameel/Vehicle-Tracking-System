@@ -5,17 +5,17 @@ The system allows users to search vehicle details using a vehicle registration n
 
 ## Features
 
-- 🔎 Search vehicle details using registration number
-- 📷 Detect vehicle registration numbers from images using EasyOCR
-- 🚗 View registered vehicles
-- ➕ Add new vehicles
-- ✏️ Edit vehicle information
-- 🗑️ Delete vehicle records
-- 🔍 Search vehicles from the admin section
-- 🔐 Admin login
-- 💾 SQLite database for storing vehicle information
-- 🌐 Flask-based web interface
-- 📱 Can be accessed through a local network or ngrok tunnel
+- Search vehicle details using registration number
+-  Detect vehicle registration numbers from images using EasyOCR
+-  View registered vehicles
+-  Add new vehicles
+-  Edit vehicle information
+-  Delete vehicle records
+-  Search vehicles from the admin section
+-  Admin login
+-  SQLite database for storing vehicle information
+-  Flask-based web interface
+-  Can be accessed through a local network or ngrok tunnel
 
 ## Technologies Used
 
